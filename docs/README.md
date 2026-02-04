@@ -21,24 +21,34 @@ All feature requirements live in `docs/features/`:
 | 3 | Financial Normalisation | `03-financial-normalisation.md` | Tier 1 |
 | 4 | Valuation Engine | `04-valuation-engine.md` | Tier 1 |
 | 5 | CIM Generator | `05-cim-generator.md` | Tier 1 |
+| 6 | Buyer Qualification & Scoring | `06-buyer-qualification.md` | Tier 2 |
+| 7 | NDA Workflow + Auto-Share CIM | `07-nda-workflow.md` | Tier 2 |
+| 8 | Buyer Q&A Agent | `08-buyer-qa-agent.md` | Tier 2 |
+| 9 | Data Room with Tiered Access | `09-data-room.md` | Tier 2 |
+| 10 | Offer Management & Comparison | `10-offer-management.md` | Tier 3 |
+| 11 | Marketplace Listing Management | `11-marketplace-listings.md` | Tier 3 |
+| 12 | Buyer-Seller Matching | `12-buyer-seller-matching.md` | Tier 3 |
+| 13 | Broker Operations Dashboard | `13-broker-dashboard.md` | Tier 3 |
 
 ### Tier 1 = Can't broker without these
 
 Build all five to enable the first deal (listing RBO companies as guinea pigs).
 
-### Tier 2 = Much better with, can workaround without (later)
+### Tier 2 = Much better with, can workaround without
 
-- Buyer qualification & scoring
-- NDA workflow + auto-share CIM
-- Buyer Q&A agent
-- Data room with tiered access
+- [Buyer Qualification & Scoring](features/06-buyer-qualification.md)
+- [NDA Workflow + Auto-Share CIM](features/07-nda-workflow.md)
+- [Buyer Q&A Agent](features/08-buyer-qa-agent.md)
+- [Data Room with Tiered Access](features/09-data-room.md)
 
-### Tier 3 = Nice-to-have, build when scaling (later)
+### Tier 3 = Nice-to-have, build when scaling
 
-- Offer management & comparison
-- Marketplace listing push
-- Buyer-seller matching
-- Broker operations dashboard
+- [Offer Management & Comparison](features/10-offer-management.md)
+- [Marketplace Listing Management](features/11-marketplace-listings.md)
+- [Buyer-Seller Matching](features/12-buyer-seller-matching.md)
+- [Broker Operations Dashboard](features/13-broker-dashboard.md)
+
+### [Product Roadmap →](ROADMAP.md)
 
 ## Shared Backend
 
