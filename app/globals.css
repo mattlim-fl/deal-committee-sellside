@@ -1,0 +1,161 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-sans/700.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+
+/* =============================================================================
+   THEME SYSTEM
+
+   Three themes available: light, dark (default), high-contrast
+   Theme is controlled via data-theme attribute on <html> element
+   ============================================================================= */
+
+/* Tailwind v4 theme tokens - these generate utility classes */
+@theme {
+  /* Theme-aware colors (use CSS variables that change per theme) */
+  --color-bg-primary: var(--theme-bg-primary);
+  --color-bg-secondary: var(--theme-bg-secondary);
+  --color-bg-tertiary: var(--theme-bg-tertiary);
+  --color-bg-elevated: var(--theme-bg-elevated);
+
+  --color-text-primary: var(--theme-text-primary);
+  --color-text-secondary: var(--theme-text-secondary);
+  --color-text-muted: var(--theme-text-muted);
+
+  --color-border-default: var(--theme-border-default);
+  --color-border-subtle: var(--theme-border-subtle);
+
+  /* Status colors (constant across themes) */
+  --color-status-error: #ef4444;
+  --color-status-warning: #f59e0b;
+  --color-status-success: #22c55e;
+  --color-status-info: #3b82f6;
+
+  --color-accent: #3b82f6;
+  --color-accent-hover: #2563eb;
+
+  /* Brand colors (constant across themes) */
+  --color-brand-primary: #10b981;
+  --color-brand-primary-hover: #059669;
+  --color-brand-secondary: #6366f1;
+  --color-brand-secondary-hover: #4f46e5;
+
+  /* Brand backgrounds (theme-aware) */
+  --color-brand-primary-bg: var(--theme-brand-primary-bg);
+  --color-brand-secondary-bg: var(--theme-brand-secondary-bg);
+
+  /* Fonts */
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+/* =============================================================================
+   DARK THEME (Default)
+   ============================================================================= */
+:root,
+[data-theme="dark"] {
+  --theme-bg-primary: #0a0a0a;
+  --theme-bg-secondary: #141414;
+  --theme-bg-tertiary: #1f1f1f;
+  --theme-bg-elevated: #262626;
+
+  --theme-text-primary: #fafafa;
+  --theme-text-secondary: #a1a1a1;
+  --theme-text-muted: #525252;
+
+  --theme-border-default: #262626;
+  --theme-border-subtle: #1f1f1f;
+
+  /* Brand backgrounds for dark */
+  --theme-brand-primary-bg: #064e3b;
+  --theme-brand-secondary-bg: #312e81;
+
+  color-scheme: dark;
+}
+
+/* =============================================================================
+   LIGHT THEME
+   ============================================================================= */
+[data-theme="light"] {
+  --theme-bg-primary: #ffffff;
+  --theme-bg-secondary: #f5f5f5;
+  --theme-bg-tertiary: #e5e5e5;
+  --theme-bg-elevated: #ffffff;
+
+  --theme-text-primary: #171717;
+  --theme-text-secondary: #525252;
+  --theme-text-muted: #a3a3a3;
+
+  --theme-border-default: #e5e5e5;
+  --theme-border-subtle: #f5f5f5;
+
+  /* Brand backgrounds for light */
+  --theme-brand-primary-bg: #d1fae5;
+  --theme-brand-secondary-bg: #e0e7ff;
+
+  color-scheme: light;
+}
+
+/* =============================================================================
+   HIGH CONTRAST THEME (Bolder dark variant)
+   ============================================================================= */
+[data-theme="high-contrast"] {
+  --theme-bg-primary: #000000;
+  --theme-bg-secondary: #0a0a0a;
+  --theme-bg-tertiary: #171717;
+  --theme-bg-elevated: #262626;
+
+  --theme-text-primary: #ffffff;
+  --theme-text-secondary: #d4d4d4;
+  --theme-text-muted: #737373;
+
+  --theme-border-default: #404040;
+  --theme-border-subtle: #262626;
+
+  /* Brand backgrounds for high contrast (more saturated) */
+  --theme-brand-primary-bg: #065f46;
+  --theme-brand-secondary-bg: #3730a3;
+
+  color-scheme: dark;
+}
+
+/* =============================================================================
+   BASE STYLES
+   Must be in @layer base so Tailwind utilities can override
+   ============================================================================= */
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  * {
+    margin: 0;
+  }
+
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    background: var(--color-bg-primary);
+    color: var(--color-text-primary);
+  }
+
+  input,
+  textarea,
+  select {
+    font-family: inherit;
+  }
+}
